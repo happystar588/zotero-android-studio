@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppTheme" parent="BaseTheme">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/white</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorAccent">@color/white</item>
+        <item name="colorSurface">@color/dark_theme_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="checkboxColor">@color/checkbox_dark</item>
+        <item name="chatTextColor">@color/white</item>
+        <item name="elevationOverlayEnabled">false</item>
+
+        <item name="pspdf__documentViewStyle">@style/CustomPspdfDocumentViewStyleDark</item>
+        <item name="pspdf__thumbnailBarStyle">@style/CustomPspdfThumbnailBarStyle</item>
+        <item name="pspdf__backgroundColor">@color/pdf_view_background_color</item>
+        <item name="pspdf__popupToolbarStyle">@style/CustomPSPDFKitPopupToolbarDark</item>
+    </style>
+    <style name="CustomPspdfDocumentViewStyleDark" parent="@style/PSPDFKit.DocumentView.Dark">
+    </style>
+
+    <style name="CustomPSPDFKitPopupToolbarDark" parent="@style/PSPDFKit.PopupToolbar.Dark">>
+        <item name="pspdf__backgroundColor">#212121</item>
+        <item name="pspdf__itemTint">@color/white</item>
+    </style>
+</resources>

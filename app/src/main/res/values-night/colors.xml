@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="red">#FF6363</color>
+    <color name="chat_divider">@color/cool_grey</color>
+    <color name="send_message_chat_divider">@color/charcoal</color>
+
+    <color name="ui_divider">#4E4E4E</color>
+    <color name="primary_text_color">@color/white</color>
+    <color name="surface">@color/black</color>
+    <color name="card_background">@color/dark_charcoal</color>
+    <color name="text_color_on_primary">@color/charcoal</color>
+    <color name="cardview_background">@color/dark_theme_surface</color>
+    <color name="room_background_color">#121212</color>
+    <color name="link_share_settings_icon_tint">@color/white</color>
+    <color name="date_picker_primary">@color/charcoal</color>
+    <color name="date_picker_accent">@color/silver</color>
+    <color name="create_home_divider">@color/charcoal</color>
+    <color name="send_message_background">@color/black</color>
+    <color name="send_message_icon_tint">@color/cool_grey</color>
+
+    <color name="toolbarColor">#121212</color>
+    <color name="toolbarActionColor">@color/cool_grey</color>
+    <color name="toolbarDivider">@color/charcoal</color>
+
+    <color name="pdf_annotations_form_background">#1C1C1E</color>
+    <color name="pdf_annotations_item_background">#000000</color>
+    <color name="pdf_annotations_divider_background">#1B1B1C</color>
+    <color name="pdf_annotations_body_text">#5B5B5E</color>
+    <color name="pdf_annotations_topbar_background">#282828</color>
+    <color name="zoteroDefaultBlue">#FF4072E5</color>
+    <color name="zoteroBlueWithDarkMode">#FF335BB8</color>
+    <color name="pdf_scrubber_background">#FF2D2D2D</color>
+    <color name="pdf_view_background_color">#FF1C1C1E</color>
+</resources>
